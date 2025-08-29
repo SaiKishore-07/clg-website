@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?
+    family Poppins:wght@100;200;300;400;600; 700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="./assets/logo.png" alt="logo" />
+                <div class="nav-links" id="navLinks">
+                    <i class="fa fa-times" onclick="hideMenu()"></i>
+                    <ul>
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="course.html">COURSE</a></li>
+                        <li><a href="blog.html">BLOG</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+                </div>
+            </a>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our Courses</h1>
+    </section>
+
+
+    <!----------------- Course -------------->
+
+    <section class="course">
+        <h1>Courses we offer</h1>
+        <p>We provide a variety of professional courses designed to help you grow your skills and build a successful
+            career in the tech industry.</p>
+
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>
+                    This intermediate course is designed for students who already understand the basics.
+                    You will start applying your knowledge through hands-on mini projects.
+                    Each module is carefully structured to bridge the gap between beginner and advanced levels.
+                </p>
+
+            </div>
+
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>
+                    Our degree courses offer a strong foundation in computer science and engineering subjects.
+                    The syllabus is industry-relevant and updated with the latest technologies.
+                    Students will gain both theoretical knowledge and practical exposure through labs.
+                </p>
+
+            </div>
+
+            <div class="course-col">
+                <h3>Post Graduation</h3>
+                <p>
+                    Our post graduation program is designed for deep specialization in your chosen domain.
+                    You'll work on advanced-level projects, research papers, and industry case studies.
+                    Classes are taught by expert professors and experienced professionals.
+                </p>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- --------------- Facilities -------------  -->
+
+    <section class="facilities">
+        <h1>Our Facilities</h1>
+        <p>
+            Our campus offers modern classrooms, smart labs, a library, and sports facilities to support all-round
+            learning.
+        </p>
+
+        <div class="row">
+            <div class="facilities-col">
+                <img src="./assets/library.png" />
+                <h3>World Class Library</h3>
+                <p>
+                    Our world class library provides thousands of books, digital resources, and a peaceful study
+                    environment
+                    for students.
+                </p>
+            </div>
+
+            <div class="facilities-col">
+                <img src="./assets/basketball.png" />
+                <h3>Largest Play Ground</h3>
+                <p>
+                    Our campus has the largest playground where students can enjoy sports, stay fit, and build team
+                    spirit.
+                </p>
+
+            </div>
+
+            <div class="facilities-col">
+                <img src="./assets/cafeteria.png" />
+                <h3>Tasty and Healthy Food</h3>
+                <p>
+                    We serve tasty and healthy food in our cafeteria to keep students energetic and focused throughout
+                    the
+                    day.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- --------------- Facilities -------------  -->
+
+    <!----------------- Course -------------->
+
+
+
+
+    <!-------------- Footer ---------->
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>
+            Welcome to our website! We are passionate about delivering high-quality content and services to our
+            users.Our goal is to make your experience smooth, informative, and enjoyable. Thank you for visiting and
+            being a
+            part of our journey!
+        </p>
+        <div class="icons">
+            <i class="fa fa-facebook"></i>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-instagram"></i>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-whatsapp"></i>
+        </div>
+        <p>Made with <i class="fa fa-heart-o"></i> by Easy Tutorials
+        </p>
+    </section>
+
+    <!-------------- Footer ---------->
+
+
+
+
+
+    <script>
+        var navLinks = document.getElementById("navLinks")
+
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+
+</html>
